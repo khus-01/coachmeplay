@@ -6,7 +6,7 @@
 {% block content %}
 <div class="dashboard-header">
     <div class="container">
-        <h1>Welcome, {{ user_name }}! <img src="{{ url_for('static', filename='images/coach-icon.png') }}" alt="Coach" style="height: 1.5rem; vertical-align: middle;"></h1>
+        <h1>Welcome, {{ user_name }}! <img src="{{ url_for('static', filename='images/coach-icon.svg') }}" alt="Coach" style="height: 1.5rem; vertical-align: middle; border-radius: 4px;"></h1>
         <p>Manage your athletes and help them reach their peak performance.</p>
     </div>
 </div>
@@ -26,37 +26,37 @@
         <h2 class="section-title">Coach Dashboard</h2>
         <div class="cards-grid">
             <div class="card dashboard-card">
-                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Manage Athletes" style="height: 3rem; margin-bottom: 1rem; border-radius: 4px;">
+                <img src="{{ url_for('static', filename='images/manage-athletes.svg') }}" alt="Manage Athletes" style="height: 3rem; margin-bottom: 1rem; border-radius: 4px;">
                 <h3>Manage Athletes</h3>
                 <p>Track and assign training plans to your athletes.</p>
                 <button class="btn btn-primary" onclick="showCoachSection('athletes')">Manage</button>
             </div>
             <div class="card dashboard-card">
-                <img src="https://images.unsplash.com/photo-1506784365847-bbad939e9335?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Schedule" style="height: 3rem; margin-bottom: 1rem; border-radius: 4px;">
+                <img src="{{ url_for('static', filename='images/schedule.svg') }}" alt="Schedule" style="height: 3rem; margin-bottom: 1rem; border-radius: 4px;">
                 <h3>Schedule</h3>
                 <p>Plan and manage your upcoming sessions.</p>
                 <button class="btn btn-primary" onclick="showCoachSection('sessions')">View Schedule</button>
             </div>
             <div class="card dashboard-card">
-                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Analytics" style="height: 3rem; margin-bottom: 1rem; border-radius: 4px;">
+                <img src="{{ url_for('static', filename='images/analytics.svg') }}" alt="Analytics" style="height: 3rem; margin-bottom: 1rem; border-radius: 4px;">
                 <h3>Analytics</h3>
                 <p>Review athlete performance and your coaching impact.</p>
                 <button class="btn btn-primary" onclick="showCoachSection('analytics')">View Reports</button>
             </div>
             <div class="card dashboard-card">
-                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Feedback" style="height: 3rem; margin-bottom: 1rem; border-radius: 4px;">
+                <img src="{{ url_for('static', filename='images/feedback.svg') }}" alt="Feedback" style="height: 3rem; margin-bottom: 1rem; border-radius: 4px;">
                 <h3>Feedback</h3>
                 <p>Provide performance feedback and tips.</p>
                 <button class="btn btn-primary">Give Feedback</button>
             </div>
             <div class="card dashboard-card">
-                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Community" style="height: 3rem; margin-bottom: 1rem; border-radius: 4px;">
+                <img src="{{ url_for('static', filename='images/community.svg') }}" alt="Community" style="height: 3rem; margin-bottom: 1rem; border-radius: 4px;">
                 <h3>Community</h3>
                 <p>Engage with athletes and other coaches.</p>
                 <button class="btn btn-primary" onclick="showCoachSection('community')">Join Now</button>
             </div>
             <div class="card dashboard-card">
-                <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Earnings" style="height: 3rem; margin-bottom: 1rem; border-radius: 4px;">
+                <img src="{{ url_for('static', filename='images/earnings.svg') }}" alt="Earnings" style="height: 3rem; margin-bottom: 1rem; border-radius: 4px;">
                 <h3>Earnings</h3>
                 <p>Track your session bookings and payments.</p>
                 <button class="btn btn-primary">View Earnings</button>
@@ -70,7 +70,7 @@
         <div class="cards-grid">
             <div class="card">
                 <div style="display: flex; align-items: center; margin-bottom: 1rem;">
-                    <img src="{{ url_for('static', filename='images/alex-runner.jpg') }}" alt="Alex Runner" style="width: 50px; height: 50px; border-radius: 50%; margin-right: 1rem;">
+                    <img src="{{ url_for('static', filename='images/alex-runner.svg') }}" alt="Alex Runner" style="width: 50px; height: 50px; border-radius: 50%; margin-right: 1rem; object-fit: cover;">
                     <h3>Alex Runner</h3>
                 </div>
                 <p><strong>Sport:</strong> Marathon Running</p>
@@ -83,7 +83,7 @@
             </div>
             <div class="card">
                 <div style="display: flex; align-items: center; margin-bottom: 1rem;">
-                    <img src="{{ url_for('static', filename='images/samira-khan.jpg') }}" alt="Samira Khan" style="width: 50px; height: 50px; border-radius: 50%; margin-right: 1rem;">
+                    <img src="{{ url_for('static', filename='images/samira-khan.svg') }}" alt="Samira Khan" style="width: 50px; height: 50px; border-radius: 50%; margin-right: 1rem; object-fit: cover;">
                     <h3>Samira Khan</h3>
                 </div>
                 <p><strong>Sport:</strong> Tennis</p>
@@ -101,7 +101,7 @@
         <h2 class="section-title">Upcoming Sessions</h2>
         <div class="card">
             <div style="display: flex; align-items: center; margin-bottom: 1rem;">
-                <img src="{{ url_for('static', filename='images/running-session.jpg') }}" alt="Running Session" style="width: 80px; height: 80px; border-radius: 8px; margin-right: 1rem;">
+                <img src="{{ url_for('static', filename='images/running-session.svg') }}" alt="Running Session" style="width: 80px; height: 80px; border-radius: 8px; margin-right: 1rem; object-fit: cover;">
                 <div>
                     <h3>Training Session with Alex Runner</h3>
                     <p><strong>Date & Time:</strong> Thu, Oct 26, 2023, 6:00 AM</p>
@@ -116,7 +116,7 @@
         </div>
         <div class="card">
             <div style="display: flex; align-items: center; margin-bottom: 1rem;">
-                <img src="{{ url_for('static', filename='images/tennis-session.jpg') }}" alt="Tennis Session" style="width: 80px; height: 80px; border-radius: 8px; margin-right: 1rem;">
+                <img src="{{ url_for('static', filename='images/tennis-session.svg') }}" alt="Tennis Session" style="width: 80px; height: 80px; border-radius: 8px; margin-right: 1rem; object-fit: cover;">
                 <div>
                     <h3>Technique Session with Samira Khan</h3>
                     <p><strong>Date & Time:</strong> Fri, Oct 27, 2023, 5:00 PM</p>
@@ -144,7 +144,7 @@
         <div class="cards-grid">
             <div class="card">
                 <div style="display: flex; align-items: center;">
-                    <img src="{{ url_for('static', filename='images/top-performer.jpg') }}" alt="Top Performer" style="width: 60px; height: 60px; border-radius: 50%; margin-right: 1rem;">
+                    <img src="{{ url_for('static', filename='images/top-performer.svg') }}" alt="Top Performer" style="width: 60px; height: 60px; border-radius: 50%; margin-right: 1rem; object-fit: cover;">
                     <div>
                         <h3>Top Performer</h3>
                         <p><strong>Alex Runner</strong></p>
@@ -154,7 +154,7 @@
             </div>
             <div class="card">
                 <div style="display: flex; align-items: center;">
-                    <img src="{{ url_for('static', filename='images/new-signups.jpg') }}" alt="New Sign-ups" style="width: 60px; height: 60px; border-radius: 50%; margin-right: 1rem;">
+                    <img src="{{ url_for('static', filename='images/new-signups.svg') }}" alt="New Sign-ups" style="width: 60px; height: 60px; border-radius: 50%; margin-right: 1rem; object-fit: cover;">
                     <div>
                         <h3>New Sign-ups</h3>
                         <p style="font-size: 2rem; font-weight: bold; color: var(--primary);">3</p>
@@ -169,7 +169,7 @@
         <h2 class="section-title">Coach Community</h2>
         <div class="card">
             <div style="display: flex; align-items: center;">
-                <img src="{{ url_for('static', filename='images/nutrition-discussion.jpg') }}" alt="Nutrition Discussion" style="width: 80px; height: 80px; border-radius: 8px; margin-right: 1rem;">
+                <img src="{{ url_for('static', filename='images/nutrition-discussion.svg') }}" alt="Nutrition Discussion" style="width: 80px; height: 80px; border-radius: 8px; margin-right: 1rem; object-fit: cover;">
                 <div>
                     <h3>Discussion: Nutrition for Endurance Athletes</h3>
                     <p>Started by CoachMike. 15 replies.</p>
@@ -179,7 +179,7 @@
         </div>
         <div class="card">
             <div style="display: flex; align-items: center;">
-                <img src="{{ url_for('static', filename='images/training-webinar.jpg') }}" alt="Training Webinar" style="width: 80px; height: 80px; border-radius: 8px; margin-right: 1rem;">
+                <img src="{{ url_for('static', filename='images/training-webinar.svg') }}" alt="Training Webinar" style="width: 80px; height: 80px; border-radius: 8px; margin-right: 1rem; object-fit: cover;">
                 <div>
                     <h3>Webinar: Advanced Training Load Management</h3>
                     <p>Date: Nov 5, 2023. Register now!</p>

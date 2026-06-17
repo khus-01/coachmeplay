@@ -114,6 +114,56 @@ def login():
 
     return render_template("login.html")
 
+@app.route("/forgot-password", methods=["GET", "POST"])
+def forgot_password():
+    if 'user_id' in session:
+        return redirect(url_for('dashboard'))
+
+    if request.method == "POST":
+        email = request.form.get("email", "").strip().lower()
+
+        if not email:
+            flash("Please enter your email address.", "error")
+            return render_template("forgot_password.html")
+
+        if email not in SIMULATED_USERS:
+            flash("No account found with that email address.", "error")
+            return render_template("forgot_password.html")
+
+        session["reset_email"] = email
+        return redirect(url_for("reset_password"))
+
+    return render_template("forgot_password.html")
+
+@app.route("/reset-password", methods=["GET", "POST"])
+def reset_password():
+    if 'user_id' in session:
+        return redirect(url_for('dashboard'))
+
+    email = session.get("reset_email")
+    if not email or email not in SIMULATED_USERS:
+        flash("Please request a password reset first.", "error")
+        return redirect(url_for("forgot_password"))
+
+    if request.method == "POST":
+        password = request.form.get("password", "")
+        confirm_password = request.form.get("confirm_password", "")
+
+        if len(password) < 6:
+            flash("Password must be at least 6 characters.", "error")
+            return render_template("reset_password.html", email=email)
+
+        if password != confirm_password:
+            flash("Passwords do not match.", "error")
+            return render_template("reset_password.html", email=email)
+
+        SIMULATED_USERS[email]["password"] = hash_password(password)
+        session.pop("reset_email", None)
+        flash("Password updated successfully. Please log in with your new password.", "success")
+        return redirect(url_for("login"))
+
+    return render_template("reset_password.html", email=email)
+
 @app.route("/logout")
 def logout():
     session.clear()

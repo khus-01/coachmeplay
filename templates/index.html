@@ -4,7 +4,7 @@
 {% block title %}Home - CoachMePlay{% endblock %}
 
 {% block content %}
-<div style="background: linear-gradient(rgba(26, 60, 108, 0.85), rgba(26, 60, 108, 0.9)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover; color: white; text-align: center; padding: 5rem 1rem; margin-top: calc(-1 * var(--navbar-height)); padding-top: calc(5rem + var(--navbar-height));">
+<div style="background: linear-gradient(rgba(26, 60, 108, 0.85), rgba(26, 60, 108, 0.9)), url('{{ url_for('static', filename='images/hero-gym.svg') }}') no-repeat center center/cover; color: white; text-align: center; padding: 5rem 1rem; margin-top: calc(-1 * var(--navbar-height)); padding-top: calc(5rem + var(--navbar-height));">
     <div class="container">
         <h1 style="font-size: 3rem; margin-bottom: 1rem;">Elevate Your Game</h1>
         <p style="font-size: 1.3rem; margin-bottom: 2rem; max-width: 700px; margin-left: auto; margin-right: auto;">
@@ -53,6 +53,5 @@
             <p>Join a vibrant community of athletes and coaches.</p>
         </div>
     </div>
-</div>
 </div>
 {% endblock %}

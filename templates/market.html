@@ -26,7 +26,7 @@
 
         <!-- Product 1 -->
         <div class="product-card">
-            <img src="/static/images/p11.jpg" alt="Tennis Racket">
+            <img src="{{ url_for('static', filename='images/p11.svg') }}" alt="Tennis Racket">
             <div class="product-info">
                 <h4 class="product-title">Professional Tennis Racket</h4>
                 <p class="product-brand">by Vega</p>
@@ -41,7 +41,7 @@
 
         <!-- Product 2 -->
         <div class="product-card">
-            <img src="/static/images/p10.jpg" alt="Cricket Set">
+            <img src="{{ url_for('static', filename='images/p10.svg') }}" alt="Cricket Set">
             <div class="product-info">
                 <h4 class="product-title">Cricket Set Up</h4>
                 <p class="product-brand">by SymActive</p>
@@ -56,7 +56,7 @@
 
         <!-- Product 3 -->
         <div class="product-card">
-            <img src="/static/images/bicycle.jpg" alt="Bicycle">
+            <img src="{{ url_for('static', filename='images/bicycle.svg') }}" alt="Bicycle">
             <div class="product-info">
                 <h4 class="product-title">Bicycle</h4>
                 <p class="product-brand">by RockRider</p>
@@ -71,7 +71,7 @@
 
         <!-- Product 4 -->
         <div class="product-card">
-            <img src="/static/images/p3.jpg" alt="Skipping Rope">
+            <img src="{{ url_for('static', filename='images/p3.svg') }}" alt="Skipping Rope">
             <div class="product-info">
                 <h4 class="product-title">Skipping Rope</h4>
                 <p class="product-brand">by BOLDFIT</p>
@@ -86,7 +86,7 @@
 
         <!-- Product 5 -->
         <div class="product-card">
-            <img src="/static/images/p4.jpg" alt="Dumbbell">
+            <img src="{{ url_for('static', filename='images/p4.svg') }}" alt="Dumbbell">
             <div class="product-info">
                 <h4 class="product-title">2kg Gym Dumbbell</h4>
                 <p class="product-brand">by Lifelong</p>
@@ -101,7 +101,7 @@
 
         <!-- Product 6 -->
         <div class="product-card">
-            <img src="/static/images/p6.jpg" alt="Hand Gripper">
+            <img src="{{ url_for('static', filename='images/p6.svg') }}" alt="Hand Gripper">
             <div class="product-info">
                 <h4 class="product-title">Adjustable Hand Grip Strengthener</h4>
                 <p class="product-brand">by Bodyband</p>
@@ -116,7 +116,7 @@
 
         <!-- Product 7 -->
         <div class="product-card">
-            <img src="/static/images/p7.jpg" alt="Click and Catch Game">
+            <img src="{{ url_for('static', filename='images/p7.svg') }}" alt="Click and Catch Game">
             <div class="product-info">
                 <h4 class="product-title">Click and Catch Game</h4>
                 <p class="product-brand">by Speedo</p>
@@ -131,7 +131,7 @@
 
         <!-- Product 8 -->
         <div class="product-card">
-            <img src="/static/images/p8.jpg" alt="Gloves">
+            <img src="{{ url_for('static', filename='images/p8.svg') }}" alt="Gloves">
             <div class="product-info">
                 <h4 class="product-title">Anti-Static Gloves</h4>
                 <p class="product-brand">by Club</p>
@@ -146,7 +146,7 @@
 
         <!-- Product 9 -->
         <div class="product-card">
-            <img src="/static/images/p9.jpg" alt="Cricket Bat">
+            <img src="{{ url_for('static', filename='images/p9.svg') }}" alt="Cricket Bat">
             <div class="product-info">
                 <h4 class="product-title">Cricket Bat</h4>
                 <p class="product-brand">by CEAT</p>
@@ -206,57 +206,4 @@
         window.location.href = "/cart";
     }
 </script>
-
-<!-- CSS -->
-<style>
-/* Filter bar */
-.filter-bar {
-    display: flex;
-    gap: 1rem;
-    margin-bottom: 2rem;
-    flex-wrap: wrap;
-}
-
-/* Product Cards like Decathlon */
-.cards-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-    gap: 1.5rem;
-}
-
-.product-card {
-    background: #fff;
-    border: 1px solid #eee;
-    border-radius: 10px;
-    padding: 1rem;
-    text-align: center;
-    transition: all 0.2s ease-in-out;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
-.product-card:hover {
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-    transform: translateY(-5px);
-}
-
-.product-card img {
-    width: 100%;
-    height: 180px;
-    object-fit: contain;
-    background: #f9f9f9;
-    border-radius: 8px;
-    margin-bottom: 1rem;
-}
-
-.product-info { margin-bottom: 1rem; }
-.product-title { font-size: 1rem; font-weight: 600; color: #222; }
-.product-brand { font-size: 0.9rem; color: #777; }
-.product-price { font-size: 1.1rem; font-weight: bold; color: #0078d4; }
-.product-rating { font-size: 0.85rem; color: #555; }
-
-.product-actions {
-    display: flex; gap: 0.5rem; justify-content: center;
-}
-</style>
 {% endblock %}

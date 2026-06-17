@@ -345,7 +345,7 @@
             html += `
                 <div class="cart-item" data-item="${idx}">
                     <div class="item-image">
-                        <img src="/static/images/${getProductImage(item.name)}" alt="${item.name}" loading="lazy">
+                        <img src="${getProductImage(item.name)}" alt="${item.name}" loading="lazy">
                     </div>
                     <div class="item-details">
                         <h4>${item.name}</h4>
@@ -562,7 +562,7 @@
             html += `
                 <div class="order-item">
                     <div class="order-item-image">
-                        <img src="/static/images/${getProductImage(item.name)}" alt="${item.name}">
+                        <img src="${getProductImage(item.name)}" alt="${item.name}">
                     </div>
                     <div class="order-item-details">
                         <div class="order-item-name">${item.name}</div>
@@ -816,17 +816,17 @@
     // Helper function
     function getProductImage(productName) {
         const imageMap = {
-            "Professional Tennis Racket": "p11.jpg",
-            "Cricket Set Up": "p10.jpg",
-            "Bicycle": "bicycle.jpg",
-            "Skipping Rope": "p3.jpg",
-            "2kg Gym Dumbbell": "p4.jpg",
-            "Hand Gripper": "p6.jpg",
-            "Click and Catch Game": "p7.jpg",
-            "Anti-Static Gloves": "p8.jpg",
-            "Cricket Bat": "p9.jpg"
+            "Professional Tennis Racket": "{{ url_for('static', filename='images/p11.svg') }}",
+            "Cricket Set Up": "{{ url_for('static', filename='images/p10.svg') }}",
+            "Bicycle": "{{ url_for('static', filename='images/bicycle.svg') }}",
+            "Skipping Rope": "{{ url_for('static', filename='images/p3.svg') }}",
+            "2kg Gym Dumbbell": "{{ url_for('static', filename='images/p4.svg') }}",
+            "Hand Gripper": "{{ url_for('static', filename='images/p6.svg') }}",
+            "Click and Catch Game": "{{ url_for('static', filename='images/p7.svg') }}",
+            "Anti-Static Gloves": "{{ url_for('static', filename='images/p8.svg') }}",
+            "Cricket Bat": "{{ url_for('static', filename='images/p9.svg') }}"
         };
-        return imageMap[productName] || "default-product.jpg";
+        return imageMap[productName] || "{{ url_for('static', filename='images/default-product.svg') }}";
     }
 
     // Event listeners
